@@ -5,8 +5,9 @@ Reads PROBLEM_LOG.md, DSA_Calendar_Plan.md and links.csv (this repo) and prints:
   - total done, new problems done in the last 7 and 14 days, revisits in the last 7 days
   - the share of the last 10 logged new problems solved without the full solution
   - Phase 1 progress and topic coverage
-  - the set for the next day: 1 new + 1 revisit on weekdays (Saturday: up to 2 revisits,
-    Sunday: none), with the sheet location and links for each problem
+  - the set for the next day: at least 1 new problem every day, Sundays included, plus a
+    revisit on some days (see Modes below), with the sheet location and links for each
+    problem
 
 Problem names and links only: this script never says how to solve anything.
 Python 3.9 standard library only.
@@ -19,12 +20,22 @@ Examples:
 Options:
   --date D          the day being closed (default: today in IST)
   --for F           the day to plan (default: D + 1)
-  --mode M          normal | exam | drive | rest (drive = revisits only, rest = nothing)
+  --mode M          normal | exam | drive | rest (see Modes below)
   --assigned "A;B"  the problems assigned for D: any not done by D goes first in F's set
+                    (see Modes for the days and modes that change this)
   --extra-done "Name=YYYY-MM-DD;..."  new problems done but not yet in PROBLEM_LOG.md
   --extra-revisit "Name=YYYY-MM-DD;..."  revisits done (ticked) but not yet marked in the log
   --remote          read the three files from GitHub (main) instead of this checkout
   --json            print JSON instead of text
+Modes (every day has 1 new problem; "+ revisit" means 1 revisit on top):
+  normal  Monday to Saturday: new + revisit. Sunday: new only.
+  exam    Monday to Friday: new + revisit. Saturday and Sunday: new only.
+  drive   the same days as exam, and the new problem is an Easy one while any is left.
+  rest    new only, every day, an Easy one while any is left.
+  "Easy" is the difficulty in links.csv. A new problem not done on D goes first; in drive
+  and rest an Easy one goes ahead of it if it is not Easy. A rolled-over revisit waits for a
+  day with a revisit. Monday to Friday, if no revisit is due, a second new problem takes its
+  place (not in rest). Phase 1 Hards are skipped.
 """
 import argparse
 import csv
@@ -202,17 +213,18 @@ def build(args, src):
 
     next_new = [n for n in plan_names if norm(n) not in done_names and norm(n) not in hards]
 
+    new_order = rolled_new + [n for n in next_new if n not in rolled_new]
+    if args.mode in ("drive", "rest"):  # stable sort: Easy first, order otherwise kept
+        new_order.sort(key=lambda n: links.get(norm(n), {}).get("difficulty") != "Easy")
+
     wd = F.weekday()  # 0 = Monday
-    s_new, s_rev = [], []
-    if args.mode == "rest" or wd == 6:
-        pass
-    elif args.mode == "drive" or wd == 5:
-        s_rev = (rolled_rev + pool_names)[:2]
-    else:
-        s_new = (rolled_new + [n for n in next_new if n not in rolled_new])[:1]
-        s_rev = (rolled_rev + pool_names)[:1]
-        if not s_rev:  # pool dry: a second new problem
-            s_new = (rolled_new + [n for n in next_new if n not in rolled_new])[:2]
+    weekday = wd < 5
+    saturday_revisit = wd == 5 and args.mode == "normal"
+    revisit_day = args.mode != "rest" and (weekday or saturday_revisit)
+    s_new = new_order[:1]  # at least one new problem every day, Sunday included
+    s_rev = (rolled_rev + pool_names)[:1] if revisit_day else []
+    if revisit_day and weekday and not s_rev:  # pool dry: a second new problem
+        s_new = new_order[:2]
 
     def item(kind, name):
         r = by_name.get(norm(name))
