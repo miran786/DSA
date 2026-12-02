@@ -75,6 +75,9 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 62 | Reverse a Linked List (recursive) | `reverse_linked_list_recursive.cpp` | `ListNode* reverseList(ListNode* head)` | linked-list / recursion | ⏳ In progress — file ready | — | 2026-11-24 | — |
 | 63 | Deletion of the Tail of Linked List | `delete_tail_of_linked_list.cpp` | `ListNode* deleteTail(ListNode* head)` | linked-list | ✅ solved | 🟡 | 2026-11-25 | 2026-11-25 |
 | 64 | Deletion of the Kth Element of Linked List | `delete_kth_node_of_linked_list.cpp` | `ListNode* deleteKthNode(ListNode* head, int k)` | linked-list | ✅ solved | 🟢 | 2026-11-26 | 2026-11-26 |
+| 65 | Convert Array to Doubly Linked List | `convert_array_to_doubly_linked_list.cpp` | `ListNode* arrayToDoublyLinkedList(vector<int> &arr)` | linked-list / doubly-linked | ⏳ In progress — file ready | — | 2026-11-29 | — |
+| 66 | Length of Loop in Linked List | `length_of_loop_in_linked_list.cpp` | `int lengthOfLoop(Node* head)` | linked-list | ⏳ In progress — file ready | — | 2026-12-02 | — |
+| 67 | Detect a Loop in a Linked List | `detect_loop_in_linked_list.cpp` | `bool detectLoop(Node* head)` | linked-list | ✅ solved | 🔴 | 2026-12-02 | 2026-12-02 |
 
 <!-- Add a row here every time a new problem file is created. Fill "Started" with today's date (YYYY-MM-DD); fill "Done" when it's solved. -->
 
@@ -89,6 +92,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 - Merge Sort (#5) — revisit once DP starts (was 🔴, divide-and-conquer)
 
 **🔴 Solution Given (Learn & re-implement):**
+- Detect a Loop in a Linked List (#67) — re-solve from a blank file
 - Reverse a Linked List (#61) — knew the logic, couldn't write the code
 - Sort Characters by Frequency (v2) (#57) — re-solve from a blank file
 - Isomorphic Strings (#51) — two-way mapping (revisited 2026-11-17 🟢)
