@@ -4,11 +4,25 @@ using namespace std;
 class Solution {
   public:
     string reverseWords(string s) {
-      string rev;
+      int n = s.size();
+      reverse(s.begin(),s.end());
+      int count=0;
+      for (int i = 0; i < n; i++)
+      {
+        if(s[i]!=' ')
+        {
+          count++;
+        }
+        if(s[i]== ' ')
+        {
+          reverse(s.begin()+i-count,s.begin()+i);
+        }
+      }
       
-      
-       
+      return(s);
     }
+
+    
 };
 
 int main() {

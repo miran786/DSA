@@ -37,8 +37,9 @@ on the Windows PC it is `G:\My Drive\Miran Boss Agent\DSA_ORDERS.md`. Since 2026
 longer on Drive; the boss can't write here, so the `BOSS_ORDERS.md` in this folder is retired.
 
 - At the start of every session, read `DSA_ORDERS.md` (path above). Since 2026-11-03 the boss
-  picks the day's problems (since 2026-11-10: 1 new + 1 revisit on weekdays, up to 2 revisits
-  on Saturdays, none on Sundays). When Miran asks, set up the files for the problems it names.
+  picks the day's problems (since 2026-11-29: at least one new problem every day, Sundays
+  included, plus a revisit on some days; `DSA_Calendar_Plan.md` has the load for each mode).
+  When Miran asks, set up the files for the problems it names.
   Don't pick other problems or re-solves yourself unless Miran asks.
 - `tools/dsa_status.py` prints the numbers and the next day's set for the boss, and
   `links.csv` holds each problem's place on Striver's sheet and its links. Add a `links.csv`

@@ -12,8 +12,9 @@ Miran's decision on Nov 2, 2026: **completion before perfection.** Cover every t
 - **The 7:30–10:30 block is for DSA only.** No CS subjects in it, and nothing in 11 AM – 3 PM.
 - **Time box (unchanged):** 25 minutes cold, then hints only if asked, one rung at a time; cap 45 minutes for a Medium, 60 for a Hard. At the cap: read the solution, close it, code it from a blank file, log it 🔴.
 - **Phase 1 skips every problem labelled Hard.** It goes to the parked list, not in the way.
-- **A topic is done when its list is done**, not when it is perfect. Sundays: the LeetCode contest at 8:00 if wanted, no new problems.
-- **The boss picks every day's problems** (full plan mode, Miran, Nov 3). Weekdays: 4 problems = 2 new (the next unsolved ones in this list, in order) + 2 revisits. Exams (Nov 16 – Dec 15): 3 = 1 new + 2 revisits. Saturdays: revisits only (7–9 AM and 3–5 PM, up to 4 each). The list arrives as Google Tasks ("DSA new: …", "DSA revisit: …") and in BOSS_ORDERS.md.
+- **A topic is done when its list is done**, not when it is perfect.
+- **At least one new problem every single day, Sundays included, no holidays** (Miran, Nov 29). A revisit comes on top, never instead.
+- **The boss picks every day's problems** (full plan mode, Miran, Nov 3): new = the next unsolved one in this list, in order. The load depends on the boss's mode. Normal: 1 new + 1 revisit Monday to Saturday, 1 new on Sunday. Exam: 1 new + 1 revisit on weekdays, 1 new on Saturday and Sunday. Drive: the same days as exam, with an Easy new one. Rest: 1 Easy new one a day. Sundays: in the 7–9 AM block. The list arrives as Google Tasks ("DSA new: …", "DSA revisit: …") and in DSA_ORDERS.md.
 - **Revisits:** every problem logged 🔴 (solution given) or 🟡 (hints), plus unfinished ones, except Hards. A 🔴 comes back 2 days after it was done and again 7 days later; a 🟡 comes back 7 days later; older ones not yet revisited come back oldest first. Solved alone on a revisit = it leaves the list; hints again = back in 7 days; solution again = back in 2 days.
 - **Missed problems roll over** to the next day first, without raising the day's count.
 - **Striver's A2Z sheet:** the names here come from it. A problem from the sheet that Miran solves outside the list still counts; PROBLEM_LOG.md is the record (the Notion tracker is stale).
