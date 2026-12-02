@@ -70,7 +70,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 57 | Sort Characters by Frequency (v2) | `sort_characters_by_frequency_v2.cpp` | `vector<char> frequencySort(string s)` | hashing / sorting | ✅ solved | 🔴 | 2026-11-19 | 2026-11-19 |
 | 58 | Traversal in Linked List | `traversal_in_linked_list.cpp` | `vector<int> traverseLinkedList(Node* head)` | linked-list / traversal | ✅ solved | 🟡 | 2026-11-21 | 2026-11-21 |
 | 59 | Middle of a Linked List | `middle_of_linked_list.cpp` | `Node* middleNode(Node* head)` | linked-list / two-pointer | ✅ solved | 🟡 | 2026-11-21 | 2026-11-21 |
-| 60 | Delete Head of Linked List | `delete_head_of_linked_list.cpp` | `ListNode* deleteHead(ListNode* &head)` | linked-list | ⏳ In progress — file ready | — | 2026-11-22 | — |
+| 60 | Delete Head of Linked List | `delete_head_of_linked_list.cpp` | `ListNode* deleteHead(ListNode* &head)` | linked-list | ✅ solved | 🟢 | 2026-11-22 | 2026-12-02 |
 | 61 | Reverse a Linked List | `reverse_linked_list.cpp` | `ListNode* reverseList(ListNode* head)` | linked-list / iterative | ✅ solved — knew the logic, couldn't write the code | 🔴 | 2026-11-23 | 2026-11-23 |
 | 62 | Reverse a Linked List (recursive) | `reverse_linked_list_recursive.cpp` | `ListNode* reverseList(ListNode* head)` | linked-list / recursion | ⏳ In progress — file ready | — | 2026-11-24 | — |
 | 63 | Deletion of the Tail of Linked List | `delete_tail_of_linked_list.cpp` | `ListNode* deleteTail(ListNode* head)` | linked-list | ✅ solved | 🟡 | 2026-11-25 | 2026-11-25 |
@@ -117,6 +117,6 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 - Upper Bound (#10) — not started yet
 
 ## Strengths (Solved Alone 🟢)
-✅ Palindrome, Bubble Sort, Insertion Sort, Counting Frequencies, Print All Divisors, Print 1 to N, Factorial, Valid Anagram, Deletion of the Kth Element of Linked List
+✅ Palindrome, Bubble Sort, Insertion Sort, Counting Frequencies, Print All Divisors, Print 1 to N, Factorial, Valid Anagram, Deletion of the Kth Element of Linked List, Delete Head of Linked List
 
 ---
