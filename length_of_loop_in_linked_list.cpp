@@ -10,7 +10,31 @@ struct Node {
 class Solution {
   public:
     int lengthOfLoop(Node* head) {
+        Node* slow = head;
+        Node* fast = head;
+        int count =0;
 
+        while(fast!= nullptr && fast->next != nullptr)
+        {
+            slow=slow->next;
+            fast=fast->next->next;
+            if(slow==fast)
+            {
+                cout<<"cycle is detected"<<endl;
+                slow= slow->next;
+                count=1;
+                while(slow!=fast)
+                {
+                    slow=slow->next;
+                    count++;
+                }
+                return count;
+
+            }
+
+           
+        }
+        return count;
     }
 };
 
