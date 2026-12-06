@@ -79,6 +79,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 66 | Length of Loop in Linked List | `length_of_loop_in_linked_list.cpp` | `int lengthOfLoop(Node* head)` | linked-list | ✅ solved | 🟢 | 2026-12-02 | 2026-12-05 |
 | 67 | Detect a Loop in a Linked List | `detect_loop_in_linked_list.cpp` | `bool detectLoop(Node* head)` | linked-list | ✅ solved | 🔴 | 2026-12-02 | 2026-12-02 |
 | 68 | Longest Common Prefix | `longest_common_prefix.cpp` | `string longestCommonPrefix(vector<string> &strs)` | string | ⏳ In progress — file ready | — | 2026-12-03 | — |
+| 69 | Find the Starting Point of a Loop in a Linked List | `find_starting_point_in_linked_list.cpp` | `Node* findStartingPoint(Node* head)` | linked-list | ✅ solved | 🟡 | 2026-12-06 | 2026-12-06 |
 
 <!-- Add a row here every time a new problem file is created. Fill "Started" with today's date (YYYY-MM-DD); fill "Done" when it's solved. -->
 
@@ -103,6 +104,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 - Fibonacci Number (#19) — two recursive calls pattern
 
 **🟡 Hints Needed (Re-solve independently):**
+- Find the Starting Point of a Loop in a Linked List (#69) — re-solve from a blank file
 - Deletion of the Tail of Linked List (#63) — re-solve from a blank file
 - Middle of a Linked List (#59) — re-solve from a blank file
 - Traversal in Linked List (#58) — re-solve from a blank file
