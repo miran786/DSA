@@ -19,7 +19,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 6 | Counting Frequencies | `counting_frequencies.cpp` | `vector<pair<int, int>> countFrequencies(vector<int> &nums)` | hashing | ✅ solved — map approach | 🟢 | — | — |
 | 7 | Highest Occurring Element | `highest_occurring_element.cpp` | `int highestOccurringElement(vector<int> &nums)` | hashing | ✅ fixed bugs — two-variable tracking (revisited 2026-10-26 — `highest_occurring_element_v2.cpp`, tie-break bug found on check, fixed after rung 1–2; revisited 2026-11-08 — `highest_occurring_element_v3.cpp`, map counting) | 🟡 | — | 2026-11-08 |
 | 8 | Search X in Sorted Array | `search_in_sorted_array.cpp` | `int searchInSortedArray(vector<int> &nums, int target)` | binary-search | ✅ solution provided — binary search O(log n) | 🔴 | — | — |
-| 9 | Lower Bound | `lower_bound.cpp` | `int lowerBound(vector<int> &nums, int x)` | binary-search | ⚠️ In progress — needs fixes | ⚠️ | — | — |
+| 9 | Lower Bound | `lower_bound.cpp` | `int lowerBound(vector<int> &nums, int x)` | binary-search | ✅ solved — hints needed | 🟡 | — | 2026-12-10 |
 | 10 | Upper Bound | `upper_bound.cpp` | `int upperBound(vector<int> &nums, int x)` | binary-search | ✅ solved (linear scan, not binary search yet) | 🟡 | — | — |
 | 11 | Print All Divisors | `print_all_divisors.cpp` | `vector<int> printAllDivisors(int n)` | math | ✅ solved — O(n) loop | 🟢 | — | — |
 | 12 | Check Prime Number | `check_prime.cpp` | `bool isPrime(int n)` | math | ✅ solution provided — O(√n) optimized | 🔴 | — | — |
@@ -49,8 +49,8 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 36 | Capacity to Ship Packages Within D Days | `ship_packages_within_days.cpp` | `int shipWithinDays(vector<int> &weights, int days)` | binary-search (on answer) | ✅ solution provided — missing feasibility check + low/high update (good faith attempt on binary search shape and inner loop) | 🔴 | 2026-10-16 | 2026-10-16 |
 | 37 | Kth Missing Positive Number | `kth_missing_positive.cpp` | `int findKthPositive(vector<int> &arr, int k)` | binary-search | ✅ fixed `<=` vs `<`, missing-count parens, out-of-bounds return — found the binary-search shape alone | 🟡 | 2026-10-22 | 2026-10-23 |
 | 38 | Aggressive Cows | `aggressive_cows.cpp` | `int aggressiveCows(vector<int> &nums, int k)` | binary-search (on answer) | ✅ solution provided — binary search on the minimum distance + greedy placement check (re-code from a blank file) | 🔴 | 2026-10-24 | 2026-10-26 |
-| 39 | Second Highest Occurring Element | `second_highest_occurring_element.cpp` | `int secondMostFrequent(vector<int> &arr)` | — | ⏳ In progress | — | 2026-10-26 | — |
-| 40 | Book Allocation Problem | `book_allocation.cpp` | `int findPages(vector<int> &nums, int m)` | — | ⏳ In progress | — | 2026-10-27 | — |
+| 39 | Second Highest Occurring Element | `second_highest_occurring_element.cpp` | `int secondMostFrequent(vector<int> &arr)` | — | ✅ solved — hints needed | 🟡 | 2026-10-26 | 2026-12-10 |
+| 40 | Book Allocation Problem | `book_allocation.cpp` | `int findPages(vector<int> &nums, int m)` | — | ✅ solved — hints needed | 🟡 | 2026-10-27 | 2026-12-10 |
 | 41 | Linear Search | `linear_search.cpp` | `int linearSearch(vector<int> &nums, int target)` | array / linear scan | ✅ solved — O(n) scan, return first match | 🟢 | 2026-10-28 | 2026-10-28 |
 | 42 | Largest Element | `largest_element.cpp` | `int largestElement(vector<int> &nums)` | array / linear scan | ✅ solved — O(n) running max, INT_MIN start | 🟢 | 2026-10-28 | 2026-10-28 |
 | 43 | Second Largest Element | `second_largest_element.cpp` | `int secondLargestElement(vector<int> &nums)` | — | ✅ solution provided — missing else-if branch, INT_MIN sentinel leak (LLONG_MIN + `-1` when none) | 🔴 | 2026-10-28 | 2026-10-28 |
@@ -64,23 +64,23 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 51 | Isomorphic Strings | `isomorphic_strings.cpp` | `bool isomorphicString(string s, string t)` | hashing / string | ✅ fix given — one-way map only; added reverse t→s map (revisited 2026-11-17 — `isomorphic_strings.cpp`, 🟢) | 🟢 | 2026-11-09 | 2026-11-09 |
 | 52 | Reverse Every Word in a String | `reverse_words_in_string.cpp` | `string reverseWords(string s)` | string / two-pointer | ✅ solved — solved with hints; fixed trailing/empty-word space and first-word start index (revisit started 2026-11-19 — `reverse_words_in_string_v2.cpp`) | 🟡 | 2026-11-11 | 2026-11-11 |
 | 53 | Valid Anagram | `valid_anagram.cpp` | `bool isAnagram(string s, string t)` | hashing / string | ✅ solved | 🟢 | 2026-11-13 | 2026-11-13 |
-| 54 | Longest Consecutive Sequence | `longest_consecutive_sequence.cpp` | `int longestConsecutive(vector<int> &nums)` | hashing / sequence | ⏳ In progress — file ready | — | 2026-11-13 | — |
-| 55 | Sort Characters by Frequency | `sort_characters_by_frequency.cpp` | `vector<char> frequencySort(string s)` | hashing / sorting | ⏳ In progress — file ready | — | 2026-11-17 | — |
-| 56 | Longest Palindromic Substring | `longest_palindromic_substring.cpp` | `string longestPalindrome(string s)` | string | ⏳ In progress — file ready | — | 2026-11-18 | — |
+| 54 | Longest Consecutive Sequence | `longest_consecutive_sequence.cpp` | `int longestConsecutive(vector<int> &nums)` | hashing / sequence | ✅ solved — hints needed | 🟡 | 2026-11-13 | 2026-12-10 |
+| 55 | Sort Characters by Frequency | `sort_characters_by_frequency.cpp` | `vector<char> frequencySort(string s)` | hashing / sorting | ✅ solved — hints needed | 🟡 | 2026-11-17 | 2026-12-10 |
+| 56 | Longest Palindromic Substring | `longest_palindromic_substring.cpp` | `string longestPalindrome(string s)` | string | ✅ solved — hints needed | 🟡 | 2026-11-18 | 2026-12-10 |
 | 57 | Sort Characters by Frequency (v2) | `sort_characters_by_frequency_v2.cpp` | `vector<char> frequencySort(string s)` | hashing / sorting | ✅ solved | 🔴 | 2026-11-19 | 2026-11-19 |
 | 58 | Traversal in Linked List | `traversal_in_linked_list.cpp` | `vector<int> traverseLinkedList(Node* head)` | linked-list / traversal | ✅ solved | 🟡 | 2026-11-21 | 2026-11-21 |
 | 59 | Middle of a Linked List | `middle_of_linked_list.cpp` | `Node* middleNode(Node* head)` | linked-list / two-pointer | ✅ solved (revisited 2026-12-07 — `middle_of_linked_list_v2.cpp`, 🟢) | 🟢 | 2026-11-21 | 2026-11-21 |
 | 60 | Delete Head of Linked List | `delete_head_of_linked_list_v2.cpp` | `ListNode* deleteHead(ListNode* &head)` | linked-list | ✅ solved alone — revisit, `delete_head_of_linked_list_v2.cpp` (revisited 2026-12-02; first pass in `delete_head_of_linked_list.cpp`) | 🟢 | 2026-11-22 | 2026-12-02 |
 | 61 | Reverse a Linked List | `reverse_linked_list.cpp` | `ListNode* reverseList(ListNode* head)` | linked-list / iterative | ✅ solved — knew the logic, couldn't write the code | 🔴 | 2026-11-23 | 2026-11-23 |
-| 62 | Reverse a Linked List (recursive) | `reverse_linked_list_recursive.cpp` | `ListNode* reverseList(ListNode* head)` | linked-list / recursion | ⏳ In progress — file ready | — | 2026-11-24 | — |
+| 62 | Reverse a Linked List (recursive) | `reverse_linked_list_recursive.cpp` | `ListNode* reverseList(ListNode* head)` | linked-list / recursion | ✅ solved — hints needed | 🟡 | 2026-11-24 | 2026-12-10 |
 | 63 | Deletion of the Tail of Linked List | `delete_tail_of_linked_list.cpp` | `ListNode* deleteTail(ListNode* head)` | linked-list | ✅ solved | 🟡 | 2026-11-25 | 2026-11-25 |
 | 64 | Deletion of the Kth Element of Linked List | `delete_kth_node_of_linked_list.cpp` | `ListNode* deleteKthNode(ListNode* head, int k)` | linked-list | ✅ solved | 🟢 | 2026-11-26 | 2026-11-26 |
 | 65 | Convert Array to Doubly Linked List | `convert_array_to_doubly_linked_list.cpp` | `ListNode* arrayToDoublyLinkedList(vector<int> &arr)` | linked-list / doubly-linked | ✅ solved | 🟢 | 2026-11-29 | 2026-12-05 |
 | 66 | Length of Loop in Linked List | `length_of_loop_in_linked_list.cpp` | `int lengthOfLoop(Node* head)` | linked-list | ✅ solved | 🟢 | 2026-12-02 | 2026-12-05 |
 | 67 | Detect a Loop in a Linked List | `detect_loop_in_linked_list.cpp` | `bool detectLoop(Node* head)` | linked-list | ✅ solved | 🔴 | 2026-12-02 | 2026-12-02 |
-| 68 | Longest Common Prefix | `longest_common_prefix.cpp` | `string longestCommonPrefix(vector<string> &strs)` | string | ⏳ In progress — file ready | — | 2026-12-03 | — |
+| 68 | Longest Common Prefix | `longest_common_prefix.cpp` | `string longestCommonPrefix(vector<string> &strs)` | string | ✅ solved — hints needed | 🟡 | 2026-12-03 | 2026-12-10 |
 | 69 | Find the Starting Point of a Loop in a Linked List | `find_starting_point_in_linked_list.cpp` | `Node* findStartingPoint(Node* head)` | linked-list | ✅ solved (revisited 2026-12-10 — `find_starting_point_in_linked_list_v2.cpp`, 🟢) | 🟢 | 2026-12-06 | 2026-12-06 |
-| 70 | Delete All Occurrences of a Key in DLL | `delete_all_occurance.cpp` | `ListNode* deleteAllOccurrences(ListNode* head, int target)` | linked-list / doubly-linked | ⏳ In progress — file ready | — | 2026-12-08 | — |
+| 70 | Delete All Occurrences of a Key in DLL | `delete_all_occurance.cpp` | `ListNode* deleteAllOccurrences(ListNode* head, int target)` | linked-list / doubly-linked | ✅ solved — hints needed | 🟡 | 2026-12-08 | 2026-12-10 |
 | 71 | Delete the Element with Value X | `delete_element_with_value_x.cpp` | `ListNode* deleteElement(ListNode* head, int x)` | linked-list | ✅ solved | 🟢 | 2026-12-09 | 2026-12-09 |
 | 72 | Delete the Middle Node of Linked List | `delete_middle_node_of_linked_list.cpp` | `ListNode* deleteMiddle(ListNode* head)` | linked-list | ✅ solved | 🟢 | 2026-12-10 | 2026-12-10 |
 
