@@ -82,6 +82,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 69 | Find the Starting Point of a Loop in a Linked List | `find_starting_point_in_linked_list.cpp` | `Node* findStartingPoint(Node* head)` | linked-list | ✅ solved | 🟡 | 2026-12-06 | 2026-12-06 |
 | 70 | Delete All Occurrences of a Key in DLL | `delete_all_occurance.cpp` | `ListNode* deleteAllOccurrences(ListNode* head, int target)` | linked-list / doubly-linked | ⏳ In progress — file ready | — | 2026-12-08 | — |
 | 71 | Delete the Element with Value X | `delete_element_with_value_x.cpp` | `ListNode* deleteElement(ListNode* head, int x)` | linked-list | ✅ solved | 🟢 | 2026-12-09 | 2026-12-09 |
+| 72 | Delete the Middle Node of Linked List | `delete_middle_node_of_linked_list.cpp` | `ListNode* deleteMiddle(ListNode* head)` | linked-list | ⏳ In progress — file ready | — | 2026-12-10 | — |
 
 <!-- Add a row here every time a new problem file is created. Fill "Started" with today's date (YYYY-MM-DD); fill "Done" when it's solved. -->
 
