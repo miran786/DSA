@@ -85,6 +85,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 72 | Delete the Middle Node of Linked List | `delete_middle_node_of_linked_list.cpp` | `ListNode* deleteMiddle(ListNode* head)` | linked-list | ✅ solved | 🟢 | 2026-12-10 | 2026-12-10 |
 | 73 | Insertion at the Head of Linked List | `insertion_at_head_of_linked_list.cpp` | `ListNode* insertAtHead(ListNode* head, int x)` | linked-list | ✅ solved | 🟢 | 2026-12-11 | 2026-12-11 |
 | 74 | Insertion at the Tail of Linked List | `insertion_at_tail_of_linked_list.cpp` | `ListNode* insertAtTail(ListNode* head, int x)` | linked-list | ✅ solved | 🟢 | 2026-12-12 | 2026-12-12 |
+| 75 | Delete Tail of Doubly Linked List | `delete_tail_of_doubly_linked_list.cpp` | `ListNode* deleteTail(ListNode* head)` | linked-list / doubly-linked | ✅ solved | 🟢 | 2026-12-13 | 2026-12-13 |
 
 <!-- Add a row here every time a new problem file is created. Fill "Started" with today's date (YYYY-MM-DD); fill "Done" when it's solved. -->
 
