@@ -86,6 +86,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 73 | Insertion at the Head of Linked List | `insertion_at_head_of_linked_list.cpp` | `ListNode* insertAtHead(ListNode* head, int x)` | linked-list | ✅ solved | 🟢 | 2026-12-11 | 2026-12-11 |
 | 74 | Insertion at the Tail of Linked List | `insertion_at_tail_of_linked_list.cpp` | `ListNode* insertAtTail(ListNode* head, int x)` | linked-list | ✅ solved | 🟢 | 2026-12-12 | 2026-12-12 |
 | 75 | Delete Tail of Doubly Linked List | `delete_tail_of_doubly_linked_list.cpp` | `ListNode* deleteTail(ListNode* head)` | linked-list / doubly-linked | ✅ solved | 🟢 | 2026-12-13 | 2026-12-13 |
+| 76 | Insertion at the Kth Position of Linked List | `insertion_at_kth_position_of_linked_list.cpp` | `ListNode* insertAtKth(ListNode* head, int x, int k)` | linked-list | ✅ solved | 🟢 | 2026-12-14 | 2026-12-14 |
 
 <!-- Add a row here every time a new problem file is created. Fill "Started" with today's date (YYYY-MM-DD); fill "Done" when it's solved. -->
 
@@ -126,6 +127,6 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 - Upper Bound (#10) — not started yet
 
 ## Strengths (Solved Alone 🟢)
-✅ Palindrome, Bubble Sort, Insertion Sort, Counting Frequencies, Print All Divisors, Print 1 to N, Factorial, Valid Anagram, Deletion of the Kth Element of Linked List, Delete Head of Linked List, Length of Loop in Linked List, Convert Array to Doubly Linked List, Delete the Element with Value X
+✅ Palindrome, Bubble Sort, Insertion Sort, Counting Frequencies, Print All Divisors, Print 1 to N, Factorial, Valid Anagram, Deletion of the Kth Element of Linked List, Delete Head of Linked List, Length of Loop in Linked List, Convert Array to Doubly Linked List, Delete the Element with Value X, Insertion at the Kth Position of Linked List
 
 ---
