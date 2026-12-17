@@ -90,6 +90,7 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 | 77 | Delete Kth Element of Doubly Linked List | `delete_kth_node_of_doubly_linked_list.cpp` | `ListNode* deleteKthNode(ListNode* head, int k)` | linked-list / doubly-linked | ⏳ in progress | — | 2026-12-15 | — |
 | 78 | Count Number of Odd Digits in a Number | `count_odd_digits.cpp` | `int countOddDigits(int n)` | math | ⏳ in progress | — | 2026-12-16 | — |
 | 79 | Insertion Before the Value X in Linked List | `insertion_before_value_x_in_linked_list.cpp` | `ListNode* insertBeforeX(ListNode* head, int X, int val)` | linked-list | ✅ solved | 🟢 | 2026-12-16 | 2026-12-16 |
+| 80 | Search in Linked List | `search_in_linked_list.cpp` | `bool searchKey(ListNode* head, int key)` | linked-list | ✅ solved | 🟢 | 2026-12-17 | 2026-12-17 |
 
 <!-- Add a row here every time a new problem file is created. Fill "Started" with today's date (YYYY-MM-DD); fill "Done" when it's solved. -->
 
@@ -130,6 +131,6 @@ Miran's DSA problem log. Rules for filling it in (dates, Status, Level) are in `
 - Upper Bound (#10) — not started yet
 
 ## Strengths (Solved Alone 🟢)
-✅ Palindrome, Bubble Sort, Insertion Sort, Counting Frequencies, Print All Divisors, Print 1 to N, Factorial, Valid Anagram, Deletion of the Kth Element of Linked List, Delete Head of Linked List, Length of Loop in Linked List, Convert Array to Doubly Linked List, Delete the Element with Value X, Insertion at the Kth Position of Linked List, Insertion Before the Value X in Linked List
+✅ Palindrome, Bubble Sort, Insertion Sort, Counting Frequencies, Print All Divisors, Print 1 to N, Factorial, Valid Anagram, Deletion of the Kth Element of Linked List, Delete Head of Linked List, Length of Loop in Linked List, Convert Array to Doubly Linked List, Delete the Element with Value X, Insertion at the Kth Position of Linked List, Insertion Before the Value X in Linked List, Search in Linked List
 
 ---
